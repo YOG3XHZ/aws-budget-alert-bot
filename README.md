@@ -1,2 +1,2 @@
-# aws-budget-gaurd
-Free-tier-friendly AWS cost guard: daily spend alerts on Telegram using Lambda + EventBridge.
+# aws-budget-alert-bot
+Free-tier-friendly AWS cost alert bot: daily spend alerts on Telegram using Lambda + EventBridge.
