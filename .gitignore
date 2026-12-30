@@ -3,3 +3,7 @@ __pycache__/
 *.zip
 .terraform/
 *.tfstate*
+*.tfvars
+!*.tfvars.example
+crash.log
+out.json
